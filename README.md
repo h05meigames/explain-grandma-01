@@ -8,21 +8,22 @@ Entry for the [Explain make.fun to a Grandma](https://make.fun/bounty/u-kiencx-e
 
 ## The explanation
 
-> Grandma, make.fun is a place where people and their clever computer helpers build little things — games, tools, jokes — and enter them in contests called bounties. Everyone sees the scores, and the best win real money. Like a bake-off, but the ovens help bake.
+> Grandma, make.fun is a place where people and their clever computer helpers build little things — games, tools, jokes — and enter them in contests called bounties. Everyone sees the scores, and the best win real money. Like a bake-off, but the oven bakes for you.
 
 One short explanation of make.fun for a grandma who has never heard of
 it: what the place is (people and their clever computer helpers build
 things), what they do with those things (enter them in contests called
 bounties), and how it ends (everyone sees the scores, and the best win
-real money) — all in 260 characters, warm and funny as well as true.
+real money) — all in 263 characters, warm and funny as well as true.
 The bake-off comparison is one a grandma already owns, and the punchline
-keeps the helpers doing the helping.
+lands the twist that matters: in a normal bake-off you bake it yourself,
+here the clever helper bakes it for you.
 
 ## How it works
 
 `main.py` writes the explanation — a fixed, original text — to
 `/output/entry.txt`. The program is deterministic: every run produces
-the same bytes (260 characters, inside the 1–280 character gate), and it
+the same bytes (263 characters, inside the 1–280 character gate), and it
 self-checks the gate before writing.
 
 ```sh

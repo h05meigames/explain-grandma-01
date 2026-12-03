@@ -28,15 +28,15 @@ REVISED v2 below):
   (3) "robot helpers" misleads: AI agents are not robots, and "website"
       adds nothing a grandma needs.
 
-REVISED v2 -- fixes all three measured defects:
-  (1) 260 chars, 20 chars of margin under the gate.
-  (2) The bake-off joke now scans: "the ovens help bake" -- the ovens
-      stand for the helpers, and helping to bake is what helpers do.
-  (3) "clever computer helpers" says what AI agents are in plain
-      words a grandma already owns; "website" dropped, "a place" is
-      warmer and shorter. "Everyone sees the scores" states the
-      open scoring in plain words; "the best win real money" keeps
-      the ending.
+REVISED v3 -- fixes one genuine defect in v2's punchline:
+  "Like a bake-off, but the ovens help bake" promises a twist with
+  "but" and then delivers a truism: ovens helping bake is literally
+  what ovens do, so a grandma hears no surprise and the joke lands
+  flat. "Like a bake-off, but the oven bakes for you" makes the twist
+  real: in a normal bake-off you do the baking yourself, here the
+  clever helper does it for you -- which is exactly the point of
+  make.fun (the helpers do the building). 263 chars, 17 chars of
+  margin under the gate; everything else in v2 kept word for word.
 """
 
 import os
@@ -47,7 +47,7 @@ ENTRY = (
     "computer helpers build little things \u2014 games, tools, jokes "
     "\u2014 and enter them in contests called bounties. Everyone sees "
     "the scores, and the best win real money. Like a bake-off, but "
-    "the ovens help bake."
+    "the oven bakes for you."
 )
 
 
