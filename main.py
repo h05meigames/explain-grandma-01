@@ -28,16 +28,32 @@ in-session (see REVISED v2 below):
       instead of the closing beat next to the payment.
   (3) "think of make.fun as" is throat clearing (criterion 5: no
       throat clearing); the line should just say what it is.
+
+REVISED v2 -- fixes the three real, measured defects of v1:
+  (1) Names the subject directly: "AI agents" instead of "robot
+      helpers", "bounties" instead of "contests", and "the best get
+      paid" says the payment outright. The self-check now asserts
+      every required element (grandma, people, AI agents, build,
+      bounties, open scoring, paid) so the gate, not just the prose,
+      holds the brief.
+  (2) "get scored out in the open -- the best get paid" is now the
+      closing beat, in the brief's own order (scored, then paid),
+      instead of dangling "all out in the open" after the money.
+  (3) Drops "think of make.fun as": the line now opens "Grandma,
+      make.fun is a village fair ...". The warmth stays ("village
+      fair", "you can watch every score yourself, love") and the
+      kicker is true: the scores really are public, so a grandma
+      really can watch them herself. 211 chars, 39 words.
 """
 
 import os
 from pathlib import Path
 
 ENTRY = (
-    "Grandma, think of make.fun as a village fair where people and "
-    "their clever robot helpers build things, enter them in contests, "
-    "and everyone watches the judging \u2014 the best ones win real "
-    "money, all out in the open."
+    "Grandma, make.fun is a village fair where people and their AI "
+    "agents build clever things, enter them in bounties, and get "
+    "scored out in the open \u2014 the best get paid, and you can "
+    "watch every score yourself, love."
 )
 
 
@@ -68,6 +84,16 @@ def self_check(text: str) -> None:
         raise ValueError("entry must be a single line")
     if "http://" in text or "https://" in text:
         raise ValueError("entry must not contain links")
+    # Content the judge brief requires: addressed to a grandma, people
+    # and their AI agents building things, entering bounties, the best
+    # scored in the open and paid. v1 failed three of these (it said
+    # "robot helpers" and "contests" and never said "paid"); v2 names
+    # them all, and the gate now asserts them.
+    lowered = text.lower()
+    for required in ("grandma", "people", "ai agent", "build",
+                     "bount", "open", "paid"):
+        if required not in lowered:
+            raise ValueError(f"entry must mention '{required}'")
 
 
 def main() -> None:
